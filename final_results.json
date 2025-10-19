@@ -1,0 +1,311 @@
+[
+  {
+    "company_name": "Global Payments",
+    "domain": "globalpayments.com",
+    "revenue": 10066208768,
+    "industry": "Specialty Business Services",
+    "employee_count": 27000,
+    "location": "Anywhere",
+    "funding_stage": null,
+    "sector": "Industrials",
+    "market_cap": 20723499008,
+    "is_public_company": true,
+    "contacts": [
+      {
+        "name": "Carter Lee",
+        "title": "Risk Analytics Director",
+        "email": "carter.lee.glo@globalpayments.com",
+        "linkedin": "linkedin.com/in/glob_carterlee",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Glenna Reichert",
+        "title": "Financial Data Manager",
+        "email": "chaim_mcdermott.glo@globalpayments.com",
+        "linkedin": "linkedin.com/in/glob_glennareichert",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Scott Jones",
+        "title": "Chief Financial Officer",
+        "email": "scott.jones.glo@globalpayments.com",
+        "linkedin": "linkedin.com/in/glob_scottjones",
+        "source": "RandomUser API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "Yahoo Finance API"
+    ],
+    "confidence": 0.56
+  },
+  {
+    "company_name": "Equifax",
+    "domain": "equifax.com",
+    "revenue": 5840200192,
+    "industry": "Consulting Services",
+    "employee_count": 15000,
+    "location": "Wexford, PA",
+    "funding_stage": null,
+    "sector": "Industrials",
+    "market_cap": 27954716672,
+    "is_public_company": true,
+    "contacts": [
+      {
+        "name": "Don Chapman",
+        "title": "Sales Manager",
+        "email": "don.chapman.equ@equifax.com",
+        "linkedin": "linkedin.com/in/equi_donchapman",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Benjamin Gutierrez",
+        "title": "Marketing Lead",
+        "email": "benjamin.gutierrez.equ@equifax.com",
+        "linkedin": "linkedin.com/in/equi_benjamingutierrez",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Kurtis Weissnat",
+        "title": "Project Manager",
+        "email": "telly.hoeger.equ@equifax.com",
+        "linkedin": "linkedin.com/in/equi_kurtisweissnat",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Ervin Howell",
+        "title": "Marketing Lead",
+        "email": "shanna.equ@equifax.com",
+        "linkedin": "linkedin.com/in/equi_ervinhowell",
+        "source": "JSONPlaceholder API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "Yahoo Finance API"
+    ],
+    "confidence": 0.56
+  },
+  {
+    "company_name": "JRG Partners LLC",
+    "domain": "jrgpartnersllc.com",
+    "revenue": null,
+    "industry": "B2B Software",
+    "employee_count": null,
+    "location": "Miami, FL",
+    "funding_stage": null,
+    "sector": null,
+    "market_cap": null,
+    "is_public_company": false,
+    "contacts": [
+      {
+        "name": "Luis Martinez",
+        "title": "Sales Manager",
+        "email": "luis.martinez.jrg@jrgpartnersllc.com",
+        "linkedin": "linkedin.com/in/jrgp_luismartinez",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Michelle Hoffman",
+        "title": "Marketing Lead",
+        "email": "michelle.hoffman.jrg@jrgpartnersllc.com",
+        "linkedin": "linkedin.com/in/jrgp_michellehoffman",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Aubree Campbell",
+        "title": "Project Manager",
+        "email": "aubree.campbell.jrg@jrgpartnersllc.com",
+        "linkedin": "linkedin.com/in/jrgp_aubreecampbell",
+        "source": "RandomUser API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "No financial data available"
+    ],
+    "confidence": 0.54
+  },
+  {
+    "company_name": "U.S. Financial Technology",
+    "domain": "usfinancialtechnology.com",
+    "revenue": null,
+    "industry": "B2B Software",
+    "employee_count": null,
+    "location": "United States",
+    "funding_stage": null,
+    "sector": null,
+    "market_cap": null,
+    "is_public_company": false,
+    "contacts": [
+      {
+        "name": "Madison Anderson",
+        "title": "VP of Engineering",
+        "email": "madison.anderson.usf@usfinancialtechnology.com",
+        "linkedin": "linkedin.com/in/usfi_madisonanderson",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Nicholas Runolfsdottir V",
+        "title": "AI Research Scientist",
+        "email": "sherwood.usf@usfinancialtechnology.com",
+        "linkedin": "linkedin.com/in/usfi_nicholasrunolfsdottirv",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Abbie Arnold",
+        "title": "Data Engineering Director",
+        "email": "abbie.arnold.usf@usfinancialtechnology.com",
+        "linkedin": "linkedin.com/in/usfi_abbiearnold",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Charles Soto",
+        "title": "Technical Lead",
+        "email": "charles.soto.usf@usfinancialtechnology.com",
+        "linkedin": "linkedin.com/in/usfi_charlessoto",
+        "source": "RandomUser API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "No financial data available"
+    ],
+    "confidence": 0.54
+  },
+  {
+    "company_name": "CoEnterprise, LLC",
+    "domain": "coenterprisellc.com",
+    "revenue": null,
+    "industry": "AI/ML",
+    "employee_count": null,
+    "location": "Anywhere",
+    "funding_stage": null,
+    "sector": null,
+    "market_cap": null,
+    "is_public_company": false,
+    "contacts": [
+      {
+        "name": "Dominic Taylor",
+        "title": "Sales Manager",
+        "email": "dominic.taylor.coe@coenterprisellc.com",
+        "linkedin": "linkedin.com/in/coen_dominictaylor",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Clementine Bauch",
+        "title": "Marketing Lead",
+        "email": "nathan.coe@coenterprisellc.com",
+        "linkedin": "linkedin.com/in/coen_clementinebauch",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Barry Nichols",
+        "title": "Marketing Lead",
+        "email": "barry.nichols.coe@coenterprisellc.com",
+        "linkedin": "linkedin.com/in/coen_barrynichols",
+        "source": "RandomUser API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "Private Company - No financial data available"
+    ],
+    "confidence": 0.36
+  },
+  {
+    "company_name": "ImpacterAI",
+    "domain": "impacterai.com",
+    "revenue": null,
+    "industry": "AI/ML",
+    "employee_count": null,
+    "location": "Anywhere",
+    "funding_stage": null,
+    "sector": null,
+    "market_cap": null,
+    "is_public_company": false,
+    "contacts": [
+      {
+        "name": "Mrs. Dennis Schulist",
+        "title": "VP of Engineering",
+        "email": "karley_dach.imp@impacterai.com",
+        "linkedin": "linkedin.com/in/impa_mrsdennisschulist",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Patricia Lebsack",
+        "title": "DevOps Manager",
+        "email": "julianne.oconner.imp@impacterai.com",
+        "linkedin": "linkedin.com/in/impa_patricialebsack",
+        "source": "JSONPlaceholder API"
+      },
+      {
+        "name": "Abigail Perkins",
+        "title": "VP of Engineering",
+        "email": "abigail.perkins.imp@impacterai.com",
+        "linkedin": "linkedin.com/in/impa_abigailperkins",
+        "source": "RandomUser API"
+      },
+      {
+        "name": "Nicholas Runolfsdottir V",
+        "title": "VP of Engineering",
+        "email": "sherwood.imp@impacterai.com",
+        "linkedin": "linkedin.com/in/impa_nicholasrunolfsdottirv",
+        "source": "JSONPlaceholder API"
+      }
+    ],
+    "signals": {
+      "recent_funding": false,
+      "hiring_data_roles": true,
+      "tech_stack_matches": true,
+      "growth_indicator": true,
+      "job_title": null,
+      "job_description": null
+    },
+    "source": [
+      "SerpAPI Jobs",
+      "Private Company - No financial data available"
+    ],
+    "confidence": 0.36
+  }
+]
